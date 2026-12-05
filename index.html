@@ -10,9 +10,9 @@
   <script src="js/common.js"></script>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/fuwaimg.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -31,38 +31,26 @@
         <li><a href="novel.html">Novel</a></li>
         <li><a href="blog.html">blog</a></li>
         <li><a href="#sec4">Contact</a></li>
-
       </ul>
     </header>
 
-    <section id="sec1"> <!-- １カラム始まり -->
-
-     
+    <section id="sec1"> <!-- About始まり -->
       <h2>About</h2>
-      <p>個人の趣味で運営している二次創作サイトです。</p>
+      <p>個人の趣味で運営している二次創作サイトです。<br>
+      取り扱いジャンルやカップリング、外部リンク（pixivなど）があればここに書けます。</p>
 
-       <dl class="flex">
-        <dt>2020.2.1</dt>
-        <dd>更新履歴などに使えるボックス</dd>
-        <dt>2020.1.8</dt>
-        <dd>タグを使ってもOKです<br>
-        改行するとこんな感じ</dd>
-        <dt>2019.12.20</dt>
-        <dd>こんなことをしています</dd>
-        <dt>2019.12.1</dt>
-        <dd>あんなことをしました</dd>
+      <!-- ▼ 更新履歴ボックス（不要なら <dl class="flex"> から </dl> まで削除OK） ▼ -->
+      <dl class="flex">
+        <dt>2026.12.05</dt>
+        <dd>サイト「真綿」を開設しました。</dd>
       </dl>
+    </section> <!-- About終わり（補完済み） -->
 
-
-
-    <section id="sec4"> <!-- １カラム始まり -->
+    <section id="sec4"> <!-- Contact始まり -->
       <h2 class="center">Contact</h2>
-      <form method="post" action="ここにアクション" class="mailform">
-        <input type="text" name="message" placeholder="お名前">
-        <textarea rows="5" name="message" placeholder="本文"></textarea>
-        <input type="submit" value="Send">
-      </form>
-    </section> <!-- １カラム終わり -->
+      <p>ご感想やメッセージなどがありましたら、以下のWaveboxからお気軽にお送りください。</p>
+      <a href="https://wavebox.me/wave/あなたのID/" target="_blank" rel="noopener noreferrer" class="btn">Waveboxを送る</a>
+    </section> <!-- Contact終わり（不要な</form>を削除済み） -->
 
     <footer>
       <section>
