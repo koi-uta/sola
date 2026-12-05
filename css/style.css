@@ -668,3 +668,45 @@ h1 span::after {
   content: none !important;
   background: none !important;
 }
+
+/* スマホでもメニューを横並びにする */
+header ul#menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+header ul#menu li {
+  margin-bottom: 0;
+}
+
+header ul#menu li a {
+  background: transparent;
+  border-left: 1px solid #c7b299;
+  border-radius: 0;
+  padding: 0 12px;
+}
+
+header ul#menu li:last-of-type a {
+  border-right: 1px solid #c7b299;
+}
+
+header ul#menu li a:hover {
+  background: transparent;
+  color: #c7b299;
+}
+
+/* リンクを選択・カーソルを乗せたときの色変化をなくす */
+a:hover,
+a:focus,
+a:active {
+  color: #242424;
+  -webkit-tap-highlight-color: transparent;
+}
+
+header ul#menu li a:hover,
+header ul#menu li a:focus,
+header ul#menu li a:active {
+  background: transparent;
+  color: #242424;
+}
