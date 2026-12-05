@@ -710,3 +710,8 @@ header ul#menu li a:active {
   background: transparent;
   color: #242424;
 }
+
+/* サイト全体を丸ゴシック（Zen Maru Gothic）にする */
+body, input, textarea, select, button {
+  font-family: 'Zen Maru Gothic', sans-serif !important;
+}
