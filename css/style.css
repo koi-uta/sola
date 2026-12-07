@@ -832,6 +832,7 @@ body.novel-page main .container section h2 span::after {
 
 .form-group label {
   display: block;
+  text-align: center;
   font-size: 0.9em;
   color: #4a3728;
   margin-bottom: 6px;
