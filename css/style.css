@@ -890,21 +890,25 @@ body.novel-page main .container section h2 span::after {
 a.form-btn,
 a.form-btn:visited,
 a.form-btn:hover {
+  display: block !important;
   width: 200px !important;
-  box-sizing: border-box;
-  margin: 40px auto 20px;
+  max-width: 200px !important;
+  box-sizing: border-box !important;
+  margin: 40px auto 20px !important;
   color: #ffffff !important;
-  text-decoration: none;
-  text-align: center;
+  text-decoration: none !important;
+  text-align: center !important;
 }
-
 
 /* ボタンを縦に2つ並べるときにすっきりさせる調整 */
 .btn-group {
-  margin: 40px auto 20px;
+  margin: 40px auto 20px !important;
+  text-align: center !important;
 }
 
-.btn-group a.form-btn {
+.btn-group a.form-btn,
+.btn-group a.form-btn:visited,
+.btn-group a.form-btn:hover {
   margin: 0 auto 10px !important;
 }
 
