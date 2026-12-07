@@ -885,3 +885,25 @@ body.novel-page main .container section h2 span::after {
 .form-btn:hover {
   opacity: 0.85;
 }
+
+/* トップへ戻るボタン（送信ボタンとお揃いデザイン） */
+a.form-btn {
+  width: fit-content;
+  margin: 40px auto 20px;
+  color: #ffffff !important;
+  text-decoration: none;
+  text-align: center;
+}
+
+/* ボタンを縦に2つ並べるときにすっきりさせる調整 */
+.btn-group {
+  margin: 40px auto 20px;
+}
+
+.btn-group a.form-btn {
+  margin: 0 auto 10px !important;
+}
+
+.btn-group a.form-btn:last-child {
+  margin-bottom: 0 !important;
+}
