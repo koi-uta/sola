@@ -751,3 +751,136 @@ h2::before {
 h2::after {
   content: "✦ ―" !important;
 }
+
+/* サイトタイトル「恋の唄」を濃いブラウンにする */
+header h1, header h1 a {
+  color: #4a3728 !important;
+}
+
+/* 小説本文の改行や空行をそのまま表示する */
+.novel-body {
+  white-space: pre-wrap !important;
+  line-height: 2 !important;
+  margin: 40px 0 !important;
+}
+
+/* 小説本文ページ専用：見出しの飾りを消してタイトルと本文を左揃えにする */
+body.novel-page main .container section,
+body.novel-page main .container section .novel-body {
+  text-align: left !important;
+}
+
+body.novel-page main .container section h2 {
+  display: block !important;
+  text-align: left !important;
+  justify-content: flex-start !important;
+  border: none !important;
+  background: none !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+}
+
+body.novel-page main .container section h2::before,
+body.novel-page main .container section h2::after,
+body.novel-page main .container section h2 span::before,
+body.novel-page main .container section h2 span::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ブログページ専用デザイン */
+.blog-post {
+  background-color: rgba(255, 255, 255, 0.55);
+  border: 1px solid #e0d3c3;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  text-align: left !important;
+}
+
+.blog-date {
+  font-size: 0.85em;
+  color: #8c7b6b;
+  margin-bottom: 5px !important;
+}
+
+.blog-post h3 {
+  color: #4a3728 !important;
+  font-size: 1.15em;
+  margin-top: 0 !important;
+  margin-bottom: 15px !important;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #c7b299;
+  text-align: left !important;
+}
+
+.blog-body {
+  white-space: pre-wrap !important;
+  line-height: 1.9 !important;
+  text-align: left !important;
+}
+/* トップページ：メールフォーム専用デザイン */
+.contact-form {
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: left !important;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9em;
+  color: #4a3728;
+  margin-bottom: 6px;
+}
+
+.form-group .required {
+  font-size: 0.75em;
+  background-color: #c7b299;
+  color: #ffffff;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 4px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  background-color: rgba(255, 255, 255, 0.75);
+  border: 1px solid #d5c4b0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95em;
+  color: #4a3728;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #8c7b6b;
+  background-color: #ffffff;
+}
+
+.form-btn {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 36px;
+  background-color: #b8a189;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  font-family: inherit;
+  font-size: 0.95em;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.form-btn:hover {
+  opacity: 0.85;
+}
