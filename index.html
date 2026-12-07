@@ -24,7 +24,7 @@
 
     <header>
       <h1>恋の唄</h1>
-      <p>個人の二次創作サイトです。<br>小説を中心にのんびり更新しています。</p>
+      <p>完全なる個人趣味の二次創作サイトです。<br>小説を中心にのんびり更新しています。</p>
 
       <ul id="menu">
         <li><a href="#sec1">About</a></li>
@@ -36,20 +36,27 @@
 
     <section id="sec1"> <!-- About始まり -->
       <h2>About</h2>
-      <p>個人で運営している二次創作サイトです。<br>
-      〇〇（作品名・ジャンル名）の△△×□□を中心に、甘め・ほのぼの系の小説をのんびり書いています。</p>
+  <p style="text-align: center !important; margin-bottom: 1.2em;">個人の趣味で運営している非公式の二次創作小説サイトです。</p>
+<p style="text-align: center !important; margin-bottom: 1.2em;">原作者様・公式・関連企業様とは一切関係ありません。</p>
+<p style="text-align: center !important; margin-bottom: 1.2em;">サイト内の文章・画像の無断転載、複製、AI学習への利用はご遠慮ください。</p>
+<p style="text-align: center !important;">管理人：そら</p>
 
-      <dl class="flex">
-        <dt>2026.12.05</dt>
-        <dd>サイト「恋の唄」を開設しました。</dd>
-      </dl>
     </section> <!-- About終わり -->
 
-    <section id="sec4"> <!-- Contact始まり -->
-      <h2>Contact</h2>
-      <p>ご感想やメッセージなどがありましたら、以下のWaveboxからお気軽にお送りください。</p>
-      <a href="https://wavebox.me/wave/jayb8z3vzku4q2az/" target="_blank" rel="noopener noreferrer" class="btn">Waveboxを送る</a>
-    </section> <!-- Contact終わり -->
+  <form action="https://formspree.io/f/mjyrkbbp" method="POST" class="contact-form">
+  <div class="form-group">
+    <label for="name">お名前（任意）</label>
+    <input type="text" id="name" name="name" placeholder="お名前">
+  </div>
+
+
+  <div class="form-group">
+    <label for="message">メッセージ <span class="required">必須</span></label>
+    <textarea id="message" name="message" rows="5" required placeholder="ご感想、メッセージ頂けると喜びます♡"></textarea>
+  </div>
+
+  <button type="submit" class="form-btn">送信する</button>
+</form>
 
     <footer>
       <section>
