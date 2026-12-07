@@ -887,13 +887,17 @@ body.novel-page main .container section h2 span::after {
 }
 
 /* トップへ戻るボタン（送信ボタンとお揃いデザイン） */
-a.form-btn {
-  width: fit-content;
+a.form-btn,
+a.form-btn:visited,
+a.form-btn:hover {
+  width: 200px !important;
+  box-sizing: border-box;
   margin: 40px auto 20px;
   color: #ffffff !important;
   text-decoration: none;
   text-align: center;
 }
+
 
 /* ボタンを縦に2つ並べるときにすっきりさせる調整 */
 .btn-group {
